@@ -804,7 +804,7 @@ paths:
                       type: 'object',
                       properties: {
                         ok: {
-                          anyOf: [{ type: 'null' }, { type: 'boolean' }]
+                          anyOf: [{ type: 'boolean' }, { type: 'null' }]
                         }
                       }
                     }
@@ -822,7 +822,7 @@ paths:
                       type: 'object',
                       properties: {
                         ok: {
-                          anyOf: [{ type: 'null' }, { type: 'boolean' }]
+                          anyOf: [{ type: 'boolean' }, { type: 'null' }]
                         }
                       }
                     }
